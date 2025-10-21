@@ -1,3 +1,4 @@
 Hello Git!
 This is a conflicting change.
 Conflict happens here!
+Edited from GitHub!
